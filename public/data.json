@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "popular":false,
+    "price": "20/month",
+    "description": "Perfect for beginners who want to start their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "Locker facility",
+      "Basic support"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "popular":true,
+    "price": "50/month",
+    "description": "Ideal for regular users who want guided workouts and better facilities.",
+    "features": [
+      "Access to gym equipment",
+      "Locker facility",
+      "Personal trainer (3 days/week)",
+      "Diet plan"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "popular":false,
+    "price": "90/month",
+    "description": "Best for advanced users who want full access and premium services.",
+    "features": [
+      "Unlimited gym access",
+      "Dedicated personal trainer",
+      "Custom diet plan",
+      "Sauna & spa access"
+    ]
+  }
+]
